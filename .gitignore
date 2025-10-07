@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.example
+
+# Sensitive data
+data/wallets.csv
+data/sample_wallets.csv
+data/*.csv
+
+# Logs and output
+logs/
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test files
+test/
+coverage/
+.nyc_output/
+
+# Build files
+dist/
+build/
+
+# Temporary files
+temp/
+tmp/
+*.tmp

@@ -1,0 +1,30 @@
+{
+  "name": "vega-token-airdrop",
+  "version": "1.0.0",
+  "description": "BSC Token Airdrop Distribution System",
+  "main": "src/airdrop.js",
+  "scripts": {
+    "airdrop": "node src/airdrop.js",
+    "batch-airdrop": "node src/smartContractAirdrop.js",
+    "generate-wallets": "node src/generateWallets.js",
+    "generate-test-wallets": "node src/generateTestWallets.js",
+    "check-balance": "node src/checkBalance.js",
+    "estimate-gas": "node src/estimateGas.js",
+    "compile": "cd contracts && forge build",
+    "test": "cd contracts && forge test",
+    "deploy": "node deployContract.js",
+    "test-batch-airdrop": "node testBatchAirdrop.js"
+  },
+  "keywords": ["bsc", "airdrop", "token", "distribution", "crypto"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.9.0",
+    "dotenv": "^16.3.1",
+    "csv-parser": "^3.0.0",
+    "csv-writer": "^1.6.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "cli-progress": "^3.12.0"
+  }
+}
